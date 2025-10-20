@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commencement Feedback Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles-dashboard.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="header-content">
+            <div>
+                <p class="eyebrow">Frogyy's Financial Advising</p>
+                <h1>Commencement Feedback Dashboard</h1>
+                <p class="lede">A snapshot of how graduates and their families experienced this year's commencement celebrations.</p>
+            </div>
+            <nav class="header-actions">
+                <a class="action-link" href="#highlights">Highlights</a>
+                <a class="action-link" href="#feedback">Feedback Mix</a>
+                <a class="action-link" href="#voices">Graduate Voices</a>
+                <a class="action-link" href="#actions">Next Steps</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <section id="highlights" class="panel">
+            <div class="panel-heading">
+                <h2>Experience Highlights</h2>
+                <p class="panel-subtitle">Key metrics gathered from post-event surveys.</p>
+            </div>
+            <div class="metric-grid">
+                <article class="metric-card">
+                    <p class="metric-label">Overall satisfaction</p>
+                    <p class="metric-value">92<small>%</small></p>
+                    <p class="metric-context">↑ 6 pts vs. last year</p>
+                </article>
+                <article class="metric-card">
+                    <p class="metric-label">Attendance loyalty</p>
+                    <p class="metric-value">78<small>%</small></p>
+                    <p class="metric-context">Would recommend our ceremony</p>
+                </article>
+                <article class="metric-card">
+                    <p class="metric-label">Logistics rating</p>
+                    <p class="metric-value">4.5<small>/5</small></p>
+                    <p class="metric-context">Average across 1,246 responses</p>
+                </article>
+                <article class="metric-card">
+                    <p class="metric-label">Memorable moments</p>
+                    <p class="metric-value">3.7K</p>
+                    <p class="metric-context">Photos tagged with #FrogyyGrads</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="feedback" class="panel">
+            <div class="panel-heading">
+                <h2>Feedback Mix</h2>
+                <p class="panel-subtitle">Breakdown of responses grouped by sentiment and theme.</p>
+            </div>
+            <div class="feedback-grid">
+                <div class="sentiment">
+                    <h3>Sentiment distribution</h3>
+                    <div class="sentiment-bar">
+                        <span class="sentiment-label">Positive</span>
+                        <div class="bar-track">
+                            <span class="bar-fill positive" style="width: 62%;"></span>
+                            <span class="bar-value">62%</span>
+                        </div>
+                    </div>
+                    <div class="sentiment-bar">
+                        <span class="sentiment-label">Neutral</span>
+                        <div class="bar-track">
+                            <span class="bar-fill neutral" style="width: 23%;"></span>
+                            <span class="bar-value">23%</span>
+                        </div>
+                    </div>
+                    <div class="sentiment-bar">
+                        <span class="sentiment-label">Constructive</span>
+                        <div class="bar-track">
+                            <span class="bar-fill negative" style="width: 15%;"></span>
+                            <span class="bar-value">15%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="themes">
+                    <h3>Top themes</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Theme</th>
+                                <th scope="col">Mentions</th>
+                                <th scope="col">Sentiment</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Venue accessibility</td>
+                                <td>312</td>
+                                <td><span class="badge badge-positive">Improved</span></td>
+                            </tr>
+                            <tr>
+                                <td>Parking &amp; arrival</td>
+                                <td>268</td>
+                                <td><span class="badge badge-neutral">Stable</span></td>
+                            </tr>
+                            <tr>
+                                <td>Graduate procession</td>
+                                <td>245</td>
+                                <td><span class="badge badge-positive">Delighted</span></td>
+                            </tr>
+                            <tr>
+                                <td>Audio &amp; staging</td>
+                                <td>187</td>
+                                <td><span class="badge badge-negative">Needs focus</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="voices" class="panel">
+            <div class="panel-heading">
+                <h2>Graduate Voices</h2>
+                <p class="panel-subtitle">Representative quotes illustrating what stood out.</p>
+            </div>
+            <div class="voice-grid">
+                <figure class="voice-card">
+                    <figcaption>
+                        <p class="quote">“Seeing my name on the big screen made the whole journey feel real. The ushers were so kind to my grandparents.”</p>
+                        <p class="attribution">— Alicia, Business Administration</p>
+                    </figcaption>
+                </figure>
+                <figure class="voice-card">
+                    <figcaption>
+                        <p class="quote">“The livestream was crystal clear and let our family in Manila celebrate with us. More of this, please!”</p>
+                        <p class="attribution">— Marco, Computer Engineering</p>
+                    </figcaption>
+                </figure>
+                <figure class="voice-card">
+                    <figcaption>
+                        <p class="quote">“Parking was the only real pinch point. It took nearly an hour to leave Lot C.”</p>
+                        <p class="attribution">— Priya, Journalism</p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="actions" class="panel panel-accent">
+            <div class="panel-heading">
+                <h2>Next Steps</h2>
+                <p class="panel-subtitle">Projects prioritized for the upcoming commencement cycle.</p>
+            </div>
+            <div class="actions-grid">
+                <article class="action-card">
+                    <h3>Streamline arrival flow</h3>
+                    <p>Partner with campus transit to pilot shuttle-only lanes and expand signage from parking decks.</p>
+                    <ul>
+                        <li><strong>Owner:</strong> Operations</li>
+                        <li><strong>Status:</strong> Planning</li>
+                        <li><strong>Launch:</strong> October 2024</li>
+                    </ul>
+                </article>
+                <article class="action-card">
+                    <h3>Accessibility concierge</h3>
+                    <p>Introduce on-demand mobility support and a dedicated seating map for families with guests requiring accommodations.</p>
+                    <ul>
+                        <li><strong>Owner:</strong> Guest Experience</li>
+                        <li><strong>Status:</strong> In Pilot</li>
+                        <li><strong>Launch:</strong> January 2025</li>
+                    </ul>
+                </article>
+                <article class="action-card">
+                    <h3>Production upgrades</h3>
+                    <p>Invest in modular staging and redundant audio feeds to ensure consistent sound across the stadium.</p>
+                    <ul>
+                        <li><strong>Owner:</strong> Production</li>
+                        <li><strong>Status:</strong> Funding Review</li>
+                        <li><strong>Launch:</strong> March 2025</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>Need deeper insights? Contact the Frogyy's Financial Advising events team at <a href="mailto:events@focoadvising.com">events@focoadvising.com</a>.</p>
+    </footer>
+</body>
+</html>
